@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NOMAD AI - Adaptive Travel Companion",
+  "description": "An AI-driven travel dashboard that predicts traveler needs and adapts the entire experience across pre-trip, live-trip, and post-trip phases using Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
